@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dr. Bhuvanasri JM | Personal Profile</title>
-  <meta name="description" content="Personal profile and academic/professional portfolio of Dr. Bhuvanasri JM." />
-  <link rel="canonical" href="https://dr-bhuvanasri.github.io/" />
+  <title>Dr. J M Bhuvanasri | BDS | Dental Intern</title>
+  <meta name="description" content="Personal profile and clinical portfolio of Dr. J M Bhuvanasri, BDS | Dental Intern at Chettinad Dental College, Chennai, Tamil Nadu, India." />
 
-  <!-- Inter & Source Serif 4 fonts for a calm, editorial academic/medical aesthetic -->
+  <!-- Google Fonts: Plus Jakarta Sans & Inter for a crisp, clinical aesthetic -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
+  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -20,22 +19,27 @@
         extend: {
           fontFamily: {
             sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
           },
           colors: {
-            ink: {
-              900: '#0f1f2e',
-              700: '#2c4154',
-              500: '#5b6f82',
-              400: '#8496a6',
+            canvas: '#f8fafc',
+            slateink: {
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+              600: '#475569',
+              500: '#64748b',
+              400: '#94a3b8',
             },
-            tealaccent: {
-              700: '#135e63',
-              600: '#18757b',
-              100: '#e6f3f3',
-              50: '#f2f9f9',
+            tealmed: {
+              900: '#134e4a',
+              800: '#115e59',
+              700: '#0f766e',
+              600: '#0d9488',
+              500: '#14b8a6',
+              100: '#ccfbf1',
+              50: '#f0fdfa',
             },
-            canvas: '#fafaf8',
           },
         },
       },
@@ -43,36 +47,39 @@
   </script>
 </head>
 
-<body class="bg-canvas text-ink-900 font-sans antialiased selection:bg-tealaccent-100 selection:text-tealaccent-700">
+<body class="bg-canvas text-slateink-900 font-sans antialiased selection:bg-tealmed-100 selection:text-tealmed-900">
 
   <!-- =========================================================
-       STICKY NAVIGATION BAR
+       1. HEADER / NAVIGATION
        ========================================================= -->
-  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-slate-200/80">
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
     <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand / Name -->
       <a href="#top" class="flex items-center gap-2.5 group shrink-0">
-        <span class="w-8 h-8 rounded-full bg-ink-900 text-white text-xs font-semibold tracking-wider flex items-center justify-center group-hover:bg-tealaccent-700 transition-colors">
-          BJ
+        <span class="w-9 h-9 rounded-full bg-tealmed-700 text-white text-xs font-display font-bold tracking-wider flex items-center justify-center shadow-sm group-hover:bg-slateink-900 transition-colors">
+          JB
         </span>
-        <span class="font-serif font-semibold text-ink-900 text-base tracking-tight">
-          Dr. Bhuvanasri JM
+        <span class="font-display font-bold text-slateink-900 text-sm sm:text-base tracking-tight">
+          Dr. J M Bhuvanasri
         </span>
       </a>
 
-      <!-- Desktop nav -->
-      <nav aria-label="Primary" class="hidden md:flex items-center gap-7 text-sm font-medium text-ink-500">
-        <a href="#about" class="hover:text-tealaccent-700 transition-colors">About</a>
-        <a href="#experience" class="hover:text-tealaccent-700 transition-colors">Experience</a>
-        <a href="#education" class="hover:text-tealaccent-700 transition-colors">Education</a>
-        <a href="#contact" class="hover:text-tealaccent-700 transition-colors">Contact</a>
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-6 text-sm font-medium text-slateink-600">
+        <a href="#about" class="hover:text-tealmed-700 transition-colors">About</a>
+        <a href="#experience" class="hover:text-tealmed-700 transition-colors">Experience</a>
+        <a href="#research" class="hover:text-tealmed-700 transition-colors">Research</a>
+        <a href="#skills" class="hover:text-tealmed-700 transition-colors">Skills</a>
+        <a href="#contact" class="hover:text-tealmed-700 transition-colors">Contact</a>
       </nav>
 
+      <!-- LinkedIn Button & Mobile Toggle -->
       <div class="flex items-center gap-2.5">
         <a
           href="https://www.linkedin.com/in/dr-bhuvanasri-jm-620421336/"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-1.5 rounded-full bg-tealaccent-700 hover:bg-tealaccent-600 text-white text-sm font-medium px-4 py-2 transition-colors shadow-sm"
+          class="hidden sm:inline-flex items-center gap-2 rounded-full bg-tealmed-700 hover:bg-tealmed-800 text-white text-sm font-medium px-4 py-2 transition-colors shadow-sm"
         >
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
@@ -80,28 +87,37 @@
           <span>LinkedIn</span>
         </a>
 
-        <!-- Mobile menu button -->
+        <!-- Mobile Menu Button -->
         <button
           id="menuBtn"
           type="button"
           aria-label="Toggle navigation menu"
           aria-expanded="false"
-          class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-ink-700 hover:bg-slate-200/70 transition-colors"
+          class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slateink-700 hover:bg-slate-100 transition-colors"
         >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
       </div>
     </div>
 
-    <!-- Mobile dropdown nav -->
-    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-canvas">
-      <nav aria-label="Mobile" class="max-w-5xl mx-auto px-5 py-3 flex flex-col gap-1 text-sm font-medium text-ink-700">
-        <a href="#about" class="py-2 px-3 rounded-lg hover:bg-tealaccent-50 hover:text-tealaccent-700">About</a>
-        <a href="#experience" class="py-2 px-3 rounded-lg hover:bg-tealaccent-50 hover:text-tealaccent-700">Experience</a>
-        <a href="#education" class="py-2 px-3 rounded-lg hover:bg-tealaccent-50 hover:text-tealaccent-700">Education</a>
-        <a href="#contact" class="py-2 px-3 rounded-lg hover:bg-tealaccent-50 hover:text-tealaccent-700">Contact</a>
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <nav aria-label="Mobile" class="max-w-5xl mx-auto px-5 py-3 flex flex-col gap-1 text-sm font-medium text-slateink-700">
+        <a href="#about" class="py-2.5 px-3 rounded-xl hover:bg-tealmed-50 hover:text-tealmed-700">About</a>
+        <a href="#experience" class="py-2.5 px-3 rounded-xl hover:bg-tealmed-50 hover:text-tealmed-700">Experience</a>
+        <a href="#research" class="py-2.5 px-3 rounded-xl hover:bg-tealmed-50 hover:text-tealmed-700">Research</a>
+        <a href="#skills" class="py-2.5 px-3 rounded-xl hover:bg-tealmed-50 hover:text-tealmed-700">Skills</a>
+        <a href="#contact" class="py-2.5 px-3 rounded-xl hover:bg-tealmed-50 hover:text-tealmed-700">Contact</a>
+        <a
+          href="https://www.linkedin.com/in/dr-bhuvanasri-jm-620421336/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-2 py-2.5 px-3 rounded-xl bg-tealmed-700 text-white text-center font-medium"
+        >
+          View LinkedIn Profile
+        </a>
       </nav>
     </div>
   </header>
@@ -109,269 +125,404 @@
   <main id="top" class="max-w-5xl mx-auto px-5 sm:px-8">
 
     <!-- =========================================================
-         HERO / HEADER SECTION
-         EDIT HERE: Replace headline, location, and tagline with
-         real details from LinkedIn.
+         2. HERO SECTION
          ========================================================= -->
-    <section class="pt-14 pb-16 sm:pt-20 sm:pb-20 border-b border-slate-200/80">
+    <section id="about" class="pt-12 pb-16 sm:pt-20 sm:pb-20 border-b border-slate-200/80 scroll-mt-20">
       <div class="flex flex-col-reverse md:flex-row md:items-center justify-between gap-10">
         <div class="max-w-2xl">
-          <div class="inline-flex items-center gap-2 rounded-full bg-tealaccent-50 border border-tealaccent-100 px-3.5 py-1 text-xs font-medium text-tealaccent-700 mb-5">
-            <span class="w-1.5 h-1.5 rounded-full bg-tealaccent-600"></span>
-            <!-- EDIT HERE: Status or location -->
-            <span>[Location · e.g., City, Country]</span>
+          <!-- Location & Contact Badge -->
+          <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-tealmed-50 border border-tealmed-100 px-3.5 py-1.5 text-xs font-medium text-tealmed-800 mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-tealmed-600"></span>
+            <span>Chennai, Tamil Nadu, India</span>
+            <span class="text-tealmed-600/50">|</span>
+            <a href="tel:8072516642" class="hover:underline font-semibold">8072516642</a>
           </div>
 
-          <h1 class="font-serif text-4xl sm:text-5xl font-semibold text-ink-900 tracking-tight leading-tight">
-            Dr. Bhuvanasri JM
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-slateink-900 tracking-tight leading-tight">
+            DR. J M BHUVANASRI
           </h1>
 
-          <!-- EDIT HERE: LinkedIn Headline / Specialty -->
-          <p class="mt-3 text-lg sm:text-xl font-medium text-tealaccent-700">
-            [Your Title / Specialty · e.g., Clinician, Researcher, or Educator]
+          <p class="mt-2.5 text-lg sm:text-xl font-semibold text-tealmed-700">
+            BDS | Dental Intern
           </p>
 
-          <!-- EDIT HERE: Brief tagline (1–2 sentences) -->
-          <p class="mt-5 text-base sm:text-[17px] text-ink-500 leading-relaxed max-w-xl">
-            [Brief professional tagline summarizing your focus, values, and areas of impact. Replace this line with a concise intro copied from your LinkedIn profile.]
+          <!-- Professional Profile Summary -->
+          <p class="mt-5 text-[15px] sm:text-base text-slateink-600 leading-relaxed">
+            Final-year Bachelor of Dental Surgery professional at Chettinad Dental College, with internship completion expected in March 2027. Gaining additional clinic-based experience at Quantum Dental Clinic, Siruseri, over the past four months, with involvement in dental healthcare communication and patient-awareness content. Interested in comprehensive dentistry, preventive oral healthcare, aesthetic dentistry, digital dentistry and the use of technology in dental practice.
           </p>
 
+          <!-- Call to Action Buttons -->
           <div class="mt-8 flex flex-wrap items-center gap-3.5">
             <a
               href="https://www.linkedin.com/in/dr-bhuvanasri-jm-620421336/"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 rounded-xl bg-ink-900 hover:bg-tealaccent-700 text-white text-sm font-medium px-6 py-3 transition-colors shadow-sm"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-tealmed-700 hover:bg-tealmed-800 text-white text-sm font-semibold px-6 py-3 transition-colors shadow-sm"
             >
-              <span>View LinkedIn Profile</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
               </svg>
+              <span>View LinkedIn Profile</span>
             </a>
+
             <a
-              href="#contact"
-              class="inline-flex items-center justify-center gap-2 rounded-xl bg-white hover:bg-tealaccent-50 text-ink-900 border border-slate-300 hover:border-tealaccent-600/50 text-sm font-medium px-6 py-3 transition-colors"
+              href="tel:8072516642"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-white hover:bg-slate-50 text-slateink-900 border border-slate-300 hover:border-tealmed-600/50 text-sm font-semibold px-6 py-3 transition-colors shadow-sm"
             >
-              <span>Get in Touch</span>
+              <svg class="w-4 h-4 text-tealmed-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+              </svg>
+              <span>Call / Contact</span>
             </a>
           </div>
         </div>
 
-        <!-- Tasteful monogram avatar placeholder (no external image dependencies) -->
+        <!-- Profile Photo Placeholder -->
         <div class="shrink-0 flex justify-start md:justify-end">
+          <!-- EDIT HERE: Replace the SVG/initials avatar below with your LinkedIn photo URL or local image file (e.g., <img src="photo.jpg" ...>) -->
           <div
-            class="w-32 h-32 sm:w-40 sm:h-40 rounded-3xl bg-gradient-to-br from-ink-900 via-ink-700 to-tealaccent-700 text-white flex flex-col items-center justify-center shadow-lg border border-white/60 ring-1 ring-slate-200/80"
+            class="w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-gradient-to-br from-slateink-900 via-tealmed-800 to-tealmed-600 text-white flex flex-col items-center justify-center shadow-lg border-4 border-white ring-1 ring-slate-200"
             role="img"
-            aria-label="Monogram avatar for Dr. Bhuvanasri JM"
+            aria-label="Initials avatar for Dr. J M Bhuvanasri"
           >
-            <span class="font-serif text-4xl sm:text-5xl font-semibold tracking-wider">BJ</span>
-            <span class="mt-1 text-[10px] uppercase tracking-[0.22em] text-tealaccent-100/90">Profile</span>
+            <span class="font-display text-4xl sm:text-5xl font-extrabold tracking-wider">JB</span>
+            <span class="mt-1 text-[10px] uppercase tracking-[0.2em] text-tealmed-100 font-medium">BDS · Intern</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         ABOUT SECTION
-         EDIT HERE: Replace bio paragraphs with your LinkedIn
-         "About" summary.
+         3. EDUCATION
          ========================================================= -->
-    <section id="about" class="py-14 sm:py-16 scroll-mt-20">
+    <section id="education" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
       <div class="flex items-baseline justify-between gap-4 mb-6">
-        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-900">About</h2>
-        <span class="text-xs font-medium text-ink-400 uppercase tracking-wider">Biography</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Education</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">Academic</span>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-sm">
-        <p class="text-ink-700 leading-relaxed text-[15px] sm:text-base">
-          [Paste your LinkedIn “About” summary here. Share your background, core areas of work, what drives your practice or research, and the types of collaborations or opportunities you welcome.]
-        </p>
-        <p class="mt-4 text-ink-500 leading-relaxed text-[15px]">
-          [Optional second paragraph: highlight key milestones, academic interests, or community contributions.]
-        </p>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         EXPERIENCE / ROLES SECTION
-         EDIT HERE: Duplicate, remove, or update timeline items
-         with real roles, organizations, dates, and bullets.
-         ========================================================= -->
-    <section id="experience" class="py-14 sm:py-16 border-t border-slate-200/80 scroll-mt-20">
-      <div class="flex items-baseline justify-between gap-4 mb-8">
-        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-900">Experience</h2>
-        <span class="text-xs font-medium text-ink-400 uppercase tracking-wider">Selected Roles</span>
-      </div>
-
-      <div class="relative border-l-2 border-slate-200 ml-2.5 sm:ml-3 space-y-8">
-
-        <!-- Role 1 -->
-        <article class="relative pl-7 sm:pl-9">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-tealaccent-700 border-4 border-canvas"></span>
-          <div class="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:border-tealaccent-600/40 transition-colors">
-            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-4">
-              <div>
-                <!-- EDIT HERE: Role title & Organization -->
-                <h3 class="text-base sm:text-lg font-semibold text-ink-900">[Role Title · e.g., Senior Consultant / Resident]</h3>
-                <p class="text-sm font-medium text-tealaccent-700 mt-0.5">[Organization / Institution Name]</p>
-              </div>
-              <!-- EDIT HERE: Dates -->
-              <span class="text-xs font-medium text-ink-500 bg-slate-100 rounded-full px-3 py-1 w-fit shrink-0">
-                [Month YYYY – Present]
-              </span>
-            </div>
-            <!-- EDIT HERE: Brief bullet(s) -->
-            <ul class="mt-3.5 text-sm text-ink-500 space-y-1.5 list-disc list-inside leading-relaxed">
-              <li>[Key responsibility, achievement, or area of focus in this role.]</li>
-            </ul>
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-tealmed-50 border border-tealmed-100 text-tealmed-700 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342" />
+            </svg>
           </div>
-        </article>
-
-        <!-- Role 2 -->
-        <article class="relative pl-7 sm:pl-9">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-canvas"></span>
-          <div class="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:border-tealaccent-600/40 transition-colors">
-            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-4">
-              <div>
-                <h3 class="text-base sm:text-lg font-semibold text-ink-900">[Previous Role Title]</h3>
-                <p class="text-sm font-medium text-tealaccent-700 mt-0.5">[Organization / Institution Name]</p>
-              </div>
-              <span class="text-xs font-medium text-ink-500 bg-slate-100 rounded-full px-3 py-1 w-fit shrink-0">
-                [Month YYYY – Month YYYY]
-              </span>
-            </div>
-            <ul class="mt-3.5 text-sm text-ink-500 space-y-1.5 list-disc list-inside leading-relaxed">
-              <li>[Brief summary of impact, projects, or clinical/research work.]</li>
-            </ul>
+          <div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-slateink-900">
+              Bachelor of Dental Surgery (BDS)
+            </h3>
+            <p class="text-sm sm:text-base font-medium text-tealmed-700 mt-0.5">
+              Chettinad Dental College
+            </p>
           </div>
-        </article>
-
-        <!-- Role 3 -->
-        <article class="relative pl-7 sm:pl-9">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-canvas"></span>
-          <div class="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:border-tealaccent-600/40 transition-colors">
-            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-4">
-              <div>
-                <h3 class="text-base sm:text-lg font-semibold text-ink-900">[Earlier Role / Fellowship / Internship]</h3>
-                <p class="text-sm font-medium text-tealaccent-700 mt-0.5">[Organization / Institution Name]</p>
-              </div>
-              <span class="text-xs font-medium text-ink-500 bg-slate-100 rounded-full px-3 py-1 w-fit shrink-0">
-                [Month YYYY – Month YYYY]
-              </span>
-            </div>
-            <ul class="mt-3.5 text-sm text-ink-500 space-y-1.5 list-disc list-inside leading-relaxed">
-              <li>[Notable training milestone, project, or contribution.]</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- =========================================================
-         EDUCATION & CREDENTIALS SECTION
-         EDIT HERE: Replace with degrees, certifications, licenses.
-         ========================================================= -->
-    <section id="education" class="py-14 sm:py-16 border-t border-slate-200/80 scroll-mt-20">
-      <div class="flex items-baseline justify-between gap-4 mb-8">
-        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-900">Education &amp; Credentials</h2>
-        <span class="text-xs font-medium text-ink-400 uppercase tracking-wider">Academic Background</span>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <!-- Education Card 1 -->
-        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm">
-          <p class="text-xs font-semibold uppercase tracking-wider text-tealaccent-700 mb-2">Degree</p>
-          <h3 class="text-base sm:text-lg font-semibold text-ink-900">[Degree / Qualification]</h3>
-          <p class="text-sm text-ink-500 mt-1">[University / Institution Name]</p>
-          <p class="text-xs text-ink-400 mt-3">[Year – Year]</p>
         </div>
-
-        <!-- Education Card 2 -->
-        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm">
-          <p class="text-xs font-semibold uppercase tracking-wider text-tealaccent-700 mb-2">Degree / Certification</p>
-          <h3 class="text-base sm:text-lg font-semibold text-ink-900">[Certification or License Title]</h3>
-          <p class="text-sm text-ink-500 mt-1">[Issuing Board / Institution]</p>
-          <p class="text-xs text-ink-400 mt-3">[Year Issued]</p>
-        </div>
-      </div>
+        <span class="inline-flex items-center rounded-full bg-tealmed-50 border border-tealmed-100 text-tealmed-800 text-xs font-semibold px-3.5 py-1.5 w-fit shrink-0">
+          Internship completion expected: March 2027
+        </span>
+      </article>
     </section>
 
     <!-- =========================================================
-         SKILLS / AREAS OF EXPERTISE SECTION
-         EDIT HERE: Replace pill labels with your real skills.
+         4. PROFESSIONAL EXPERIENCE
          ========================================================= -->
-    <section id="skills" class="py-14 sm:py-16 border-t border-slate-200/80">
+    <section id="experience" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
       <div class="flex items-baseline justify-between gap-4 mb-6">
-        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-900">Areas of Expertise</h2>
-        <span class="text-xs font-medium text-ink-400 uppercase tracking-wider">Skills</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Professional Experience</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">Clinic</span>
+      </div>
+
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 sm:gap-4 pb-5 border-b border-slate-100">
+          <div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-slateink-900">
+              Quantum Dental Clinic, Siruseri
+            </h3>
+            <p class="text-sm font-medium text-tealmed-700 mt-0.5">
+              Clinic-based experience
+            </p>
+          </div>
+          <span class="inline-flex items-center rounded-full bg-slate-100 text-slateink-700 text-xs font-semibold px-3.5 py-1.5 w-fit shrink-0">
+            Approximately 4 months
+          </span>
+        </div>
+
+        <ul class="mt-5 space-y-3 text-sm sm:text-[15px] text-slateink-600 leading-relaxed">
+          <li class="flex items-start gap-3">
+            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+            <span>Contributed to dental health awareness and educational content for the clinic’s social media platforms.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+            <span>Prepared patient-friendly information on teeth whitening, tooth sensitivity, dental fluorosis, early childhood caries and bruxism.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+            <span>Supported clear communication of oral health information for public awareness.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+            <span>Gained exposure to the professional environment and communication needs of a dental clinic.</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         5. CLINICAL TRAINING & ACADEMIC EXPOSURE
+         ========================================================= -->
+    <section id="clinical" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between gap-4 mb-6">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Clinical Training &amp; Academic Exposure</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">BDS Disciplines</span>
+      </div>
+
+      <p class="text-sm sm:text-[15px] text-slateink-600 leading-relaxed mb-6">
+        Undergraduate clinical training across core BDS disciplines:
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Oral Medicine &amp; Radiology
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Oral Pathology
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Conservative Dentistry &amp; Endodontics
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Prosthodontics
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Periodontics
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Paediatric Dentistry
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Oral &amp; Maxillofacial Surgery
+        </div>
+        <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm font-medium text-slateink-800 shadow-sm flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-tealmed-600 shrink-0"></span>
+          Public Health Dentistry
+        </div>
+      </div>
+
+      <div class="mt-6 rounded-2xl bg-tealmed-50/70 border border-tealmed-100 p-5 text-sm sm:text-[15px] text-slateink-700 leading-relaxed">
+        <span class="font-semibold text-tealmed-900">Academic exposure:</span>
+        Academic exposure includes oral diagnosis, dental radiography, preventive dentistry, oral hygiene education, patient communication and treatment-planning concepts.
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. RESEARCH, HEALTH EDUCATION PROJECTS & POSTERS
+         ========================================================= -->
+    <section id="research" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between gap-4 mb-6">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Research, Projects &amp; Posters</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">Academic Work</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Cross-sectional Study -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between md:col-span-2">
+          <div>
+            <span class="inline-flex items-center rounded-full bg-tealmed-50 border border-tealmed-100 text-tealmed-800 text-xs font-semibold px-3 py-1">
+              Cross-sectional study
+            </span>
+            <h3 class="font-display text-base sm:text-lg font-bold text-slateink-900 mt-3 leading-snug">
+              “Association Between eHealth Literacy and Patient Trust in AI-Assisted Dental Healthcare Among Patients Attending a Dental Teaching Hospital.”
+            </h3>
+            <p class="mt-3 text-sm text-slateink-600 leading-relaxed">
+              Worked on questionnaire development, adapting eHEALS-related questions and exploring patient use of AI for dental self-assessment and cross-checking treatment information.
+            </p>
+          </div>
+        </article>
+
+        <!-- Oral Health Education -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center rounded-full bg-emerald-50 border border-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1">
+              Oral health education
+            </span>
+            <h3 class="font-display text-base font-bold text-slateink-900 mt-3 leading-snug">
+              Children’s Oral-Hygiene Mirror Concept
+            </h3>
+            <p class="mt-2.5 text-sm text-slateink-600 leading-relaxed">
+              Contributed to a children’s educational oral-hygiene mirror concept incorporating brushing guidance and oral hygiene instructions.
+            </p>
+          </div>
+        </article>
+
+        <!-- Seminars, Presentations & Posters -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm md:col-span-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center rounded-full bg-slate-100 text-slateink-700 text-xs font-semibold px-3 py-1 w-fit">
+              Seminars, Presentations &amp; Posters
+            </span>
+          </div>
+          <p class="text-sm sm:text-[15px] text-slateink-600 leading-relaxed">
+            Prepared academic presentations and educational material on dental and public health topics. Poster work has included:
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2.5">
+            <span class="rounded-full bg-slate-50 border border-slate-200 text-slateink-800 text-sm px-4 py-1.5 font-medium">
+              USAG-1 gene suppression and dental regeneration
+            </span>
+            <span class="rounded-full bg-slate-50 border border-slate-200 text-slateink-800 text-sm px-4 py-1.5 font-medium">
+              Dentin as a bone graft material
+            </span>
+            <span class="rounded-full bg-slate-50 border border-slate-200 text-slateink-800 text-sm px-4 py-1.5 font-medium">
+              Oral lichen planus
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. SKILLS (3 Crisp Cards)
+         ========================================================= -->
+    <section id="skills" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between gap-4 mb-6">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Skills</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">Capabilities</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Dental / Academic -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-tealmed-50 border border-tealmed-100 text-tealmed-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+            </svg>
+          </div>
+          <h3 class="font-display text-base font-bold text-slateink-900">Dental / Academic</h3>
+          <p class="mt-2.5 text-sm text-slateink-600 leading-relaxed">
+            Oral health education, preventive dentistry concepts, dental radiography knowledge, patient communication, literature review and academic presentation development.
+          </p>
+        </div>
+
+        <!-- Digital / Creative -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-tealmed-50 border border-tealmed-100 text-tealmed-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42" />
+            </svg>
+          </div>
+          <h3 class="font-display text-base font-bold text-slateink-900">Digital / Creative</h3>
+          <p class="mt-2.5 text-sm text-slateink-600 leading-relaxed">
+            Canva, graphic design, healthcare social media content, educational poster design, presentation design and AI-assisted research workflows.
+          </p>
+        </div>
+
+        <!-- Professional -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-tealmed-50 border border-tealmed-100 text-tealmed-700 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-base font-bold text-slateink-900">Professional</h3>
+          <p class="mt-2.5 text-sm text-slateink-600 leading-relaxed">
+            Communication, teamwork, creativity, attention to detail, adaptability and time management.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. AREAS OF INTEREST (Tag Cloud)
+         ========================================================= -->
+    <section id="interests" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between gap-4 mb-6">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Areas of Interest</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">Focus</span>
       </div>
 
       <div class="flex flex-wrap gap-2.5">
-        <span class="rounded-full bg-white border border-slate-200 text-ink-700 text-sm px-4 py-2 shadow-sm">[Specialty Area 1]</span>
-        <span class="rounded-full bg-white border border-slate-200 text-ink-700 text-sm px-4 py-2 shadow-sm">[Specialty Area 2]</span>
-        <span class="rounded-full bg-white border border-slate-200 text-ink-700 text-sm px-4 py-2 shadow-sm">[Clinical / Research Skill]</span>
-        <span class="rounded-full bg-white border border-slate-200 text-ink-700 text-sm px-4 py-2 shadow-sm">[Leadership &amp; Mentoring]</span>
-        <span class="rounded-full bg-white border border-slate-200 text-ink-700 text-sm px-4 py-2 shadow-sm">[Publications / Writing]</span>
-        <span class="rounded-full bg-white border border-slate-200 text-ink-700 text-sm px-4 py-2 shadow-sm">[Additional Skill]</span>
+        <span class="rounded-full bg-white border border-slate-200 text-slateink-800 text-sm font-medium px-4 py-2 shadow-sm hover:border-tealmed-600/50 transition-colors">Comprehensive dentistry</span>
+        <span class="rounded-full bg-white border border-slate-200 text-slateink-800 text-sm font-medium px-4 py-2 shadow-sm hover:border-tealmed-600/50 transition-colors">Aesthetic dentistry</span>
+        <span class="rounded-full bg-white border border-slate-200 text-slateink-800 text-sm font-medium px-4 py-2 shadow-sm hover:border-tealmed-600/50 transition-colors">Digital dentistry and CAD/CAM</span>
+        <span class="rounded-full bg-white border border-slate-200 text-slateink-800 text-sm font-medium px-4 py-2 shadow-sm hover:border-tealmed-600/50 transition-colors">Preventive and community dentistry</span>
+        <span class="rounded-full bg-white border border-slate-200 text-slateink-800 text-sm font-medium px-4 py-2 shadow-sm hover:border-tealmed-600/50 transition-colors">Dental research</span>
+        <span class="rounded-full bg-tealmed-50 border border-tealmed-100 text-tealmed-800 text-sm font-semibold px-4 py-2 shadow-sm">AI applications in dentistry</span>
       </div>
     </section>
 
     <!-- =========================================================
-         PUBLICATIONS / HIGHLIGHTS SECTION (Optional)
-         EDIT HERE: Add papers, awards, talks, or key projects.
+         9. EXTRACURRICULAR ACHIEVEMENTS
          ========================================================= -->
-    <section id="highlights" class="py-14 sm:py-16 border-t border-slate-200/80">
-      <div class="flex items-baseline justify-between gap-4 mb-8">
-        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink-900">Publications &amp; Highlights</h2>
-        <span class="text-xs font-medium text-ink-400 uppercase tracking-wider">Optional</span>
+    <section id="achievements" class="py-12 sm:py-16 border-b border-slate-200/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between gap-4 mb-6">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slateink-900">Extracurricular Achievements</h2>
+        <span class="text-xs font-semibold text-slateink-400 uppercase tracking-wider">Athletics</span>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <article class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm flex flex-col justify-between">
-          <div>
-            <span class="text-xs font-medium text-tealaccent-700 bg-tealaccent-50 rounded-full px-2.5 py-0.5">
-              Publication / Research
-            </span>
-            <h3 class="mt-3 text-base font-semibold text-ink-900">[Title of Paper, Talk, or Project]</h3>
-            <p class="mt-2 text-sm text-ink-500 leading-relaxed">
-              [One-sentence description, journal or conference name, and year.]
-            </p>
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-6">
+          <div class="shrink-0 w-24 h-24 rounded-2xl bg-gradient-to-br from-tealmed-700 to-slateink-900 text-white flex flex-col items-center justify-center shadow-sm">
+            <span class="font-display text-3xl font-extrabold leading-none">~55</span>
+            <span class="mt-1 text-[11px] uppercase tracking-wider text-tealmed-100 font-medium">Medals</span>
           </div>
-        </article>
-
-        <article class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm flex flex-col justify-between">
-          <div>
-            <span class="text-xs font-medium text-tealaccent-700 bg-tealaccent-50 rounded-full px-2.5 py-0.5">
-              Award / Recognition
-            </span>
-            <h3 class="mt-3 text-base font-semibold text-ink-900">[Award, Honor, or Milestone]</h3>
-            <p class="mt-2 text-sm text-ink-500 leading-relaxed">
-              [Brief context on the awarding organization and year.]
-            </p>
-          </div>
-        </article>
+          <ul class="space-y-2.5 text-sm sm:text-[15px] text-slateink-600 leading-relaxed">
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+              <span>Former school-level athlete with approximately 55 medals across sporting events.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+              <span>Primarily competed in 800 m running, with participation in 400 m, 1500 m, 3 km and 5 km events.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-tealmed-600 shrink-0"></span>
+              <span>Also participated in Kho Kho, handball, throwball, swimming and badminton.</span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- =========================================================
-         CONTACT / FOOTER SECTION
-         EDIT HERE: Update the email address placeholder below.
+         10. CONTACT SECTION
          ========================================================= -->
-    <section id="contact" class="py-14 sm:py-16 border-t border-slate-200/80 scroll-mt-20">
-      <div class="bg-ink-900 text-white rounded-3xl p-8 sm:p-10 shadow-md flex flex-col md:flex-row md:items-center justify-between gap-8">
+    <section id="contact" class="py-12 sm:py-16 scroll-mt-20">
+      <div class="bg-slateink-900 text-white rounded-3xl p-8 sm:p-10 shadow-md flex flex-col md:flex-row md:items-center justify-between gap-8">
         <div class="max-w-lg">
-          <h2 class="font-serif text-2xl sm:text-3xl font-semibold">Connect &amp; Contact</h2>
-          <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
-            For professional inquiries, academic collaborations, or speaking opportunities, feel free to reach out via email or LinkedIn.
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">Contact</h2>
+          <p class="mt-2.5 text-sm sm:text-base text-slate-300 leading-relaxed">
+            Open to dental internships, clinical opportunities, research collaborations, and healthcare communication projects.
           </p>
-          <p class="mt-4 text-sm text-tealaccent-100">
-            <!-- EDIT HERE: Replace with your real email address -->
-            Email:
-            <a href="mailto:hello@example.com" class="underline underline-offset-4 hover:text-white transition-colors">
-              [your-email@example.com]
-            </a>
-          </p>
+
+          <dl class="mt-6 space-y-2.5 text-sm">
+            <div class="flex flex-wrap items-center gap-2">
+              <dt class="text-slate-400 font-medium">Phone:</dt>
+              <dd>
+                <a href="tel:8072516642" class="text-tealmed-100 hover:text-white underline underline-offset-4 transition-colors font-medium">
+                  8072516642
+                </a>
+              </dd>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <dt class="text-slate-400 font-medium">Location:</dt>
+              <dd class="text-slate-200">Chennai, Tamil Nadu, India</dd>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <dt class="text-slate-400 font-medium">Website:</dt>
+              <dd>
+                <a href="https://dr-bhuvanasri.github.io/" target="_blank" rel="noopener noreferrer" class="text-tealmed-100 hover:text-white underline underline-offset-4 transition-colors">
+                  https://dr-bhuvanasri.github.io/
+                </a>
+              </dd>
+            </div>
+          </dl>
         </div>
 
         <div class="flex flex-col sm:flex-row gap-3 shrink-0">
@@ -379,9 +530,12 @@
             href="https://www.linkedin.com/in/dr-bhuvanasri-jm-620421336/"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 rounded-xl bg-tealaccent-600 hover:bg-tealaccent-700 text-white text-sm font-medium px-6 py-3 transition-colors"
+            class="inline-flex items-center justify-center gap-2 rounded-xl bg-tealmed-600 hover:bg-tealmed-700 text-white text-sm font-semibold px-6 py-3 transition-colors"
           >
-            <span>Connect on LinkedIn</span>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            <span>LinkedIn</span>
           </a>
         </div>
       </div>
@@ -390,28 +544,13 @@
 
   <!-- Footer -->
   <footer class="border-t border-slate-200/80 mt-4">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-400">
-      <p>&copy; <span id="year">2026</span> Dr. Bhuvanasri JM. All rights reserved.</p>
-      <div class="flex items-center gap-5">
-        <a
-          href="https://dr-bhuvanasri.github.io/"
-          class="hover:text-tealaccent-700 transition-colors"
-        >
-          dr-bhuvanasri.github.io
-        </a>
-        <a
-          href="https://www.linkedin.com/in/dr-bhuvanasri-jm-620421336/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="hover:text-tealaccent-700 transition-colors"
-        >
-          LinkedIn
-        </a>
-      </div>
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slateink-400">
+      <p>&copy; <span id="year">2027</span> Dr. J M Bhuvanasri. All rights reserved.</p>
+      <a href="#top" class="hover:text-tealmed-700 transition-colors">Back to top &uarr;</a>
     </div>
   </footer>
 
-  <!-- Lightweight script for mobile menu toggle & dynamic copyright year -->
+  <!-- Minimal JavaScript for mobile menu & dynamic copyright year -->
   <script>
     (function () {
       const yearEl = document.getElementById('year');
